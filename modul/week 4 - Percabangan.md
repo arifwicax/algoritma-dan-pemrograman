@@ -228,8 +228,9 @@ else:
     print("Error: Operator tidak valid")
     hasil = None
 
+# Output hasil
 if hasil is not None:
-    print(f"Hasil: {angka1} {operator} {angka2} = {hasil}")
+    print("Hasil:", hasil)
 ```
 
 ## Tips dan Best Practices
