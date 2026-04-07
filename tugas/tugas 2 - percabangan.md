@@ -171,10 +171,10 @@ Selamat! Anda berhasil lulus dengan grade A.
    - Fitur bonus jika ada
 
 ## Pengumpulan
-- **Deadline:** 1 minggu setelah tugas diberikan
-- **Format:** File Python (.py) untuk setiap soal atau satu file lengkap
+- **Deadline:** 2 minggu setelah tugas diberikan
 - **Naming:** tugas2_nama_nim.py atau folder tugas2_nama_nim/
-- **Cara:** Upload ke sistem LMS atau kirim email
+- **Cara:** Upload ke sistem LMS
+- **Format:** File pdf dan berikan link drive untuk pengumpulan file Python (.py)/ ipynb untuk setiap soal atau satu file lengkap
 
 ## Catatan Penting
 - Pastikan semua program bisa dijalankan tanpa error

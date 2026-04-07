@@ -259,7 +259,6 @@ Ingin bermain lagi? (y/n): y
 
 Perulangan adalah fondasi penting dalam programming. Dengan menguasai konsep ini, kalian akan bisa menyelesaikan berbagai masalah kompleks dengan elegant. Ingat, programming bukan hanya tentang syntax, tapi juga problem solving dan logical thinking.
 
-Selamat mengerjakan dan semoga sukses! 🚀
+Selamat mengerjakan dan semoga sukses!
 
 ---
-*"The only way to learn programming is by programming." - Anonymous*
